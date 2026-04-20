@@ -33,7 +33,7 @@ export default function Page() {
         </h1>
         <h1 className=" text-lg font-bold text-blue-700">บันทึกการกิน</h1>
 
-        {/* แสดงรูปจาก Internet */}
+ 
         <Image
           className="mt-5"
           src="https://cdn-icons-png.flaticon.com/128/561/561611.png"
